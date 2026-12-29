@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Skin Steps",
+    "slug": "skin-steps",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "skinsteps",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "ca.kolmyndunn.skinsteps",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Skin Steps connects to your Mac over Wi-Fi while the app is being built."
+      }
+    },
+    "android": {
+      "package": "ca.kolmyndunn.skinsteps",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFCF5C",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "server"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Skin Steps uses a photo you choose to look for signs like redness, bumps or dry patches.",
+          "cameraPermission": "Skin Steps uses the camera so you can take a photo of your skin.",
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}
